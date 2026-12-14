@@ -39,9 +39,11 @@ The default database is `mongodb://127.0.0.1:27017/mern_auth`. If you use a diff
 | Terminal | Command | Open |
 | --- | --- | --- |
 | API | `npm start --prefix backend` | [Health check](http://localhost:3000/) |
-| React | `npm run dev --prefix frontend` | [App](http://localhost:5173/) |
+| React | `npm run dev --prefix frontend` | [MERN login](http://localhost:5174/) |
 
-**Try the full flow.** Open **Sign Up**, enter a sample email and a password of at least six characters, then log in. Refresh the profile to see the session persist. Select **Logout** and revisit [the profile](http://localhost:5173/home) to see the redirect back to login.
+These links open services on your computer after both commands are running. The React server uses port `5174` and stops if that port is busy. Check the terminal for startup errors before opening the link.
+
+**Try the full flow.** Open **Sign Up**, enter a sample email and a password of at least six characters, then log in. Refresh the profile to see the session persist. Select **Logout** and revisit [the profile](http://localhost:5174/home) to see the redirect back to login.
 
 ## How sign-in works
 
